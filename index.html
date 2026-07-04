@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>البوابة الرقمية لكلية العلوم والتكنولوجيا - جامعة غرداية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f0e8;
+  --card:#ffffff;
+  --ink:#1a1208;
+  --muted:#7d6c57;
+  --line:#ddd0bb;
+  --black:#140d04;
+  --black2:#241705;
+  --gold:#b8860b;
+  --gold2:#d9a620;
+  --blue:#20456d;
+  --green:#1e6a39;
+  --red:#9d2d2d;
+  --soft:#fbf7ef;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,var(--black),var(--black2));border-bottom:3px solid var(--gold);box-shadow:0 4px 18px rgba(0,0,0,.24)}
+.header-inner{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:280px}
+.logos{display:flex;align-items:center;gap:6px}
+.logo{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;background:#fff}
+.brand-title{font-family:'Amiri',serif;color:#fff;font-size:1.02rem;font-weight:700;line-height:1.1}
+.brand-sub{color:#d7b24b;font-size:.68rem;margin-top:2px}
+.nav{display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap}
+.nav a{color:#cdbd9d;text-decoration:none;border:1px solid transparent;border-radius:9px;padding:7px 13px;font-weight:800;font-size:.78rem;transition:.2s}
+.nav a:hover,.nav a.active{background:var(--gold);color:#120d05;border-color:var(--gold)}
+.sync{display:flex;align-items:center;gap:6px;color:#eadfcb;font-size:.75rem;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 15px 34px}
+.hero{text-align:center;margin:6px 0 18px}
+.hero h1{font-family:'Amiri',serif;font-size:1.6rem;color:#201508;margin-bottom:4px}
+.hero p{color:var(--muted);font-size:.86rem}.year{display:inline-block;margin-top:8px;background:#120d05;color:#d7b24b;border:1px solid var(--gold);border-radius:999px;padding:3px 12px;font-size:.7rem;font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 22px}
+.stat{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:13px;padding:14px 10px;text-align:center;box-shadow:0 5px 16px rgba(0,0,0,.08)}
+.stat .num{font-family:'Amiri',serif;font-size:2.05rem;color:var(--gold);font-weight:700;line-height:1}
+.stat .label{font-size:.75rem;color:var(--muted);font-weight:800;margin-top:6px}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:20px 0 10px;gap:12px}
+.section-head h2{font-family:'Amiri',serif;font-size:1.18rem;color:#201508}.section-head small{color:var(--muted);font-size:.78rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.service{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 5px 17px rgba(0,0,0,.07);transition:.18s}
+.service:hover{transform:translateY(-2px);box-shadow:0 9px 24px rgba(0,0,0,.11)}
+.service-top{background:linear-gradient(135deg,#120b03,#2a1d0d);color:#fff;padding:9px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.service-top strong{font-size:.86rem}.status{background:var(--gold);color:#120d05;border-radius:999px;padding:2px 8px;font-size:.65rem;font-weight:900;white-space:nowrap}
+.service-body{padding:12px 12px 13px}.service-title{font-weight:900;color:#22170a;font-size:.98rem;margin-bottom:4px}.service-desc{color:var(--muted);font-size:.76rem;line-height:1.55;min-height:38px}.service-meta{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.pill{border-radius:999px;padding:2px 8px;font-size:.65rem;font-weight:900;border:1px solid}.p-green{background:#e8f5e9;color:#1e6a39;border-color:#b7dfbf}.p-blue{background:#e8f0fe;color:#244a86;border-color:#bfd0f0}.p-gold{background:#fff3cd;color:#8a6200;border-color:#efd98a}.buttons{display:flex;gap:7px;margin-top:9px}.btn{border:none;border-radius:9px;padding:8px 12px;font-family:'Cairo',sans-serif;font-weight:900;cursor:pointer;font-size:.76rem;transition:.18s}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}.btn.gold{background:var(--gold);color:#120d05}.btn.blue{background:var(--blue);color:#fff}.btn.light{background:#f7efe2;color:#6b5737;border:1px solid var(--line)}.btn.green{background:var(--green);color:#fff}.btn.red{background:var(--red);color:#fff}.wide-card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 17px rgba(0,0,0,.07);padding:16px;margin-top:18px}.track-box{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:10px}.input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fff;font-family:'Cairo',sans-serif;color:#1a1208;outline:none}.input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,134,11,.13)}.track-result{margin-top:12px;background:#fbf7ef;border:1px solid var(--line);border-radius:12px;padding:12px;display:none}.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.step{padding:4px 10px;border-radius:999px;background:#f3eadb;border:1px solid var(--line);font-size:.72rem;font-weight:800;color:#6c573a}.step.done{background:#e8f5e9;color:#1e6a39;border-color:#b7dfbf}.modal{position:fixed;inset:0;background:rgba(0,0,0,.58);display:none;align-items:center;justify-content:center;z-index:200;padding:16px}.modal.show{display:flex}.modal-card{width:min(820px,100%);max-height:92vh;overflow:auto;background:var(--bg);border:1px solid var(--gold);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.35)}.modal-head{background:linear-gradient(135deg,#120b03,#2a1d0d);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:3px solid var(--gold)}.modal-head h3{font-family:'Amiri',serif;font-size:1.2rem}.close{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:9px;padding:4px 10px;font-size:1.1rem;cursor:pointer}.form{padding:16px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.field label{display:block;color:#6d5c45;font-size:.75rem;font-weight:900;margin:0 2px 5px}.field.full{grid-column:1/-1}.receipt{margin-top:12px;border:2px solid var(--gold);background:#fffaf1;border-radius:13px;padding:14px;text-align:center;display:none}.receipt .code{font-family:'Amiri',serif;color:var(--gold);font-size:1.8rem;font-weight:700;direction:ltr}.footer{margin-top:25px;text-align:center;color:var(--muted);font-size:.75rem;line-height:1.8}.footer strong{color:#3b2d17}
+@media(max-width:900px){.header-inner{flex-direction:column;align-items:stretch}.brand{justify-content:center}.sync{justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{padding:16px 10px}.stats,.services,.grid{grid-template-columns:1fr}.track-box{grid-template-columns:1fr}.hero h1{font-size:1.35rem}.service-desc{min-height:auto}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="logos">
+        <img class="logo" src="assets/logo-univ-ghardaia.png" alt="University of Ghardaia">
+        <img class="logo" src="assets/logo-fst-ghardaia.png" alt="Faculty of Science and Technology">
+      </div>
+      <div>
+        <div class="brand-title">كلية العلوم والتكنولوجيا | جامعة غرداية</div>
+        <div class="brand-sub">Faculty of Science and Technology - Digital Services Portal</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="active" href="#home">الرئيسية</a>
+      <a href="#services">الخدمات</a>
+      <a href="#track">متابعة الطلب</a>
+      <a href="admin.html">لوحة الإدارة</a>
+    </nav>
+    <div class="sync"><span class="dot"></span> متاحة الآن</div>
+  </div>
+</header>
+<main class="wrap" id="home">
+  <section class="hero">
+    <h1>البوابة الرقمية لكلية العلوم والتكنولوجيا</h1>
+    <p>فضاء موحد لاستقبال ومعالجة طلبات الطلبة إلكترونيًا</p>
+    <span class="year">السنة الجامعية 2026 - 2027</span>
+  </section>
+  <section class="stats" aria-label="statistics">
+    <div class="stat"><div class="num" id="statServices">11</div><div class="label">خدمة رقمية</div></div>
+    <div class="stat"><div class="num" id="statRequests">0</div><div class="label">طلبات مستقبلة</div></div>
+    <div class="stat"><div class="num" id="statOpen">8</div><div class="label">خدمات مفتوحة</div></div>
+    <div class="stat"><div class="num">2027</div><div class="label">السنة الجامعية</div></div>
+  </section>
+
+  <div id="services" class="section-head"><h2>بوابة الخدمات</h2><small>اختر الخدمة المناسبة ثم املأ الاستمارة الإلكترونية</small></div>
+  <section class="services" id="servicesGrid"></section>
+
+  <section class="wide-card" id="track">
+    <div class="section-head" style="margin:0 0 8px"><h2>متابعة الطلب</h2><small>أدخل رقم الوصل لمعرفة حالة الطلب</small></div>
+    <div class="track-box">
+      <input class="input" id="trackInput" placeholder="مثال: FST-2027-0001">
+      <button class="btn gold" onclick="trackRequest()">بحث</button>
+    </div>
+    <div class="track-result" id="trackResult"></div>
+  </section>
+
+  <div class="footer">
+    <strong>كلية العلوم والتكنولوجيا - جامعة غرداية</strong><br>
+    البريد الرسمي: vice.dean.studies@univ-ghardaia.dz | الهاتف: 029258027
+  </div>
+</main>
+
+<div class="modal" id="requestModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="modalTitle">إيداع طلب</h3>
+      <button class="close" onclick="closeModal()">×</button>
+    </div>
+    <form class="form" id="requestForm" onsubmit="submitRequest(event)">
+      <input type="hidden" id="serviceName">
+      <div class="grid">
+        <div class="field"><label>اللقب والاسم</label><input class="input" id="fullName" required></div>
+        <div class="field"><label>رقم التسجيل</label><input class="input" id="matricule" required></div>
+        <div class="field"><label>القسم</label><select id="department" required>
+          <option value="">اختر القسم</option>
+          <option>قسم التعليم المشترك في العلوم والتكنولوجيا</option>
+          <option>قسم الآلية والكهروميكانيك</option>
+          <option>قسم هندسة الطرائق</option>
+          <option>قسم الهندسة المدنية</option>
+          <option>قسم الرياضيات والإعلام الآلي</option>
+        </select></div>
+        <div class="field"><label>السنة/المستوى</label><select id="level" required><option value="">اختر المستوى</option><option>ليسانس 1</option><option>ليسانس 2</option><option>ليسانس 3</option><option>ماستر 1</option><option>ماستر 2</option></select></div>
+        <div class="field"><label>التخصص</label><input class="input" id="specialty" placeholder="مثال: آلية، هندسة كيميائية..."></div>
+        <div class="field"><label>رقم الهاتف</label><input class="input" id="phone" required></div>
+        <div class="field full"><label>البريد الإلكتروني</label><input class="input" type="email" id="email" placeholder="example@email.com"></div>
+        <div class="field full"><label>موضوع الطلب أو الملاحظات</label><textarea id="notes" rows="4" placeholder="اكتب توضيحًا مختصرًا للطلب والوثائق التي ستودعها عند الحاجة"></textarea></div>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-start;margin-top:14px;flex-wrap:wrap">
+        <button class="btn gold" type="submit">إرسال الطلب</button>
+        <button class="btn light" type="button" onclick="closeModal()">إلغاء</button>
+      </div>
+      <div class="receipt" id="receiptBox">
+        <div>تم استلام طلبكم بنجاح. رقم الوصل:</div>
+        <div class="code" id="receiptCode"></div>
+        <small>احتفظ بهذا الرقم لمتابعة حالة الطلب.</small>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+const services = [
+  {cat:'المسار البيداغوجي', icon:'↩', name:'إعادة الإدماج', desc:'إيداع طلب إعادة الإدماج للطلبة المتخلين أو المقصيين وفق الشروط المعمول بها.', status:'متاحة', tags:['طلب بيداغوجي','وثائق مطلوبة']},
+  {cat:'المسار البيداغوجي', icon:'⏸', name:'طلب عطلة أكاديمية', desc:'طلب تعليق الدراسة مؤقتًا لأسباب مبررة وفق الآجال والإجراءات الرسمية.', status:'متاحة', tags:['طلب بيداغوجي','متابعة إدارية']},
+  {cat:'التسجيلات', icon:'🎓', name:'تسجيلات الماستر', desc:'استقبال ملفات الترشح والتسجيل في الماستر حسب الفئات المعتمدة.', status:'متاحة', tags:['ماستر','ترشح']},
+  {cat:'التسجيلات', icon:'⇄', name:'التحويلات', desc:'إيداع ومتابعة طلبات التحويل الداخلي أو الخارجي حسب المناصب والشروط.', status:'قريبًا', tags:['تحويل','دراسة ملف']},
+  {cat:'المتابعة', icon:'📝', name:'الطعون', desc:'استقبال الطعون المرتبطة بالنتائج أو الترتيب أو الخدمات البيداغوجية.', status:'متاحة', tags:['طعن','آجال محددة']},
+  {cat:'الخدمات الإدارية', icon:'📄', name:'طلب الوثائق', desc:'طلب وثائق إدارية أو بيداغوجية ومتابعة جاهزيتها.', status:'متاحة', tags:['وثائق','سحب لاحق']},
+  {cat:'التواصل', icon:'💬', name:'الشكاوى والانشغالات', desc:'إرسال انشغال أو اقتراح إلى مصالح الكلية لمعالجته.', status:'متاحة', tags:['انشغال','اقتراح']},
+  {cat:'التواصل', icon:'📅', name:'حجز موعد', desc:'طلب موعد مع نائب العميد أو المصلحة المختصة حسب الموضوع.', status:'متاحة', tags:['موعد','تنظيم']},
+  {cat:'التميز', icon:'★', name:'الطالب خمس نجوم', desc:'استقبال ملفات المترشحين لتجربة الطالب خمس نجوم وتقييم الوثائق.', status:'قريبًا', tags:['تميز','مسابقة']},
+  {cat:'الإعلام', icon:'📢', name:'الإعلانات', desc:'فضاء مركزي لنشر الإعلانات الرسمية وروابط التحميل.', status:'متاحة', tags:['إعلان','روابط']},
+  {cat:'الإعلام', icon:'📂', name:'تحميل الملفات الرسمية', desc:'تحميل النماذج والمناشير والوثائق الرسمية الخاصة بالكلية.', status:'متاحة', tags:['نماذج','PDF']}
+];
+function getRequests(){return JSON.parse(localStorage.getItem('fst_requests')||'[]')}
+function setRequests(data){localStorage.setItem('fst_requests',JSON.stringify(data))}
+function renderServices(){
+  const grid=document.getElementById('servicesGrid');
+  grid.innerHTML=services.map((s,i)=>`<article class="service">
+    <div class="service-top"><strong>${s.icon} ${s.cat}</strong><span class="status">${s.status}</span></div>
+    <div class="service-body"><div class="service-title">${s.name}</div><div class="service-desc">${s.desc}</div>
+    <div class="service-meta">${s.tags.map((t,j)=>`<span class="pill ${j?'p-blue':'p-green'}">${t}</span>`).join('')}</div>
+    <div class="buttons"><button class="btn gold" onclick="openService('${s.name.replace(/'/g,'')}')">فتح الخدمة</button><button class="btn light" onclick="location.hash='track'">متابعة</button></div></div>
+  </article>`).join('');
+  updateStats();
+}
+function updateStats(){
+  const r=getRequests();
+  document.getElementById('statRequests').textContent=r.length;
+  document.getElementById('statServices').textContent=services.length;
+  document.getElementById('statOpen').textContent=services.filter(s=>s.status==='متاحة').length;
+}
+function openService(name){
+  document.getElementById('serviceName').value=name;
+  document.getElementById('modalTitle').textContent='إيداع طلب: '+name;
+  document.getElementById('requestForm').reset();
+  document.getElementById('serviceName').value=name;
+  document.getElementById('receiptBox').style.display='none';
+  document.getElementById('requestModal').classList.add('show');
+}
+function closeModal(){document.getElementById('requestModal').classList.remove('show')}
+function submitRequest(e){
+  e.preventDefault();
+  const arr=getRequests();
+  const code='FST-2027-'+String(arr.length+1).padStart(4,'0');
+  const req={code,service:serviceName.value,fullName:fullName.value,matricule:matricule.value,department:department.value,level:level.value,specialty:specialty.value,phone:phone.value,email:email.value,notes:notes.value,status:'تم الاستلام',date:new Date().toLocaleString('ar-DZ')};
+  arr.unshift(req); setRequests(arr);
+  document.getElementById('receiptCode').textContent=code;
+  document.getElementById('receiptBox').style.display='block';
+  updateStats();
+}
+function trackRequest(){
+  const code=document.getElementById('trackInput').value.trim();
+  const box=document.getElementById('trackResult');
+  const req=getRequests().find(r=>r.code.toLowerCase()===code.toLowerCase());
+  box.style.display='block';
+  if(!req){box.innerHTML='<strong>لم يتم العثور على طلب بهذا الرقم.</strong><br><small>يرجى التأكد من رقم الوصل.</small>';return}
+  const statuses=['تم الاستلام','قيد الدراسة','بانتظار وثائق إضافية','تمت المعالجة'];
+  let idx=Math.max(0,statuses.indexOf(req.status));
+  box.innerHTML=`<strong>${req.service}</strong><br><small>${req.fullName} - ${req.department}</small><div class="steps">${statuses.map((s,i)=>`<span class="step ${i<=idx?'done':''}">${s}</span>`).join('')}</div><p style="margin-top:8px;color:#6d5c45;font-size:.8rem">الحالة الحالية: <strong>${req.status}</strong></p>`;
+}
+renderServices();
+</script>
+</body>
+</html>
